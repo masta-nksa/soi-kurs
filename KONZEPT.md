@@ -369,6 +369,7 @@ Module, keine Voraussetzung, optional zu lesen, aus den Modulen verlinkt.
 | Seite | Anschluss |
 |---|---|
 | Sortierverfahren | M5, und M3 als Komplexitätsvergleich |
+| Sortieren mit eigenem Schlüssel | M5, zwei Konzeptblöcke: Schlüssel mit mehreren Kriterien; Reihenfolge begründen (Austauschargument, Brute-Force-Gegenprobe). Mit eigenen Übungen und Lösungen: `cardgame` ST1/ST2 (2022/2023) und vier Trockenübungen |
 | geplant: warum `liste.pop(0)` O(N) ist | M3 |
 | geplant: wie eine Menge in O(1) nachschlägt | M3 |
 
@@ -842,7 +843,12 @@ Offen-Liste ist kleiner.
 - **M5 Sortieren und Suchen** — Anker `sushi` ST2/ST4, Transferaufgabe
   `Thermalquellen` ST1 aus 2022/2023. Erste Anwendung von Gerüststufe 3
   (`vorlage-stufe3.py`) und **erstes Modul im neuen Seitenformat**
-- **Hintergrundrubrik** — erste Seite `docs/hintergrund/sortierverfahren.md`
+- **Hintergrundrubrik** — erste Seite `docs/hintergrund/sortierverfahren.md`;
+  zweite Seite `docs/hintergrund/sortieren-mit-schluessel.md` (Theorieeinheit zu
+  Schlüsseln und Austauschargument, ohne Aufgabenbezug, mit Konzeptblock-Aufbau),
+  dazu `...-uebungen.md` und `...-loesung.md` (Anker `cardgame` ST1/ST2, Gerüststufe 3).
+  ST2 liest zeilenweise statt über die Wortliste, weil die Eingabe bis zu 10⁷
+  Zahlen hat und die Wortliste mehrere hundert MB belegt
 
 **Anmerkung zu `wagashi`.** Die Aufgabe war als zweiter M2-Anker vorgesehen
 (Abschnitt 6 und 7), ist dort aber falsch einsortiert: ST1 ist die Summe aller

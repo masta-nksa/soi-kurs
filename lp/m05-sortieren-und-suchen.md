@@ -50,6 +50,15 @@ auseinanderläuft.
 - Entscheiden, ob die Hintergrundseite
   [Sortierverfahren](../docs/hintergrund/sortierverfahren.md) im Unterricht
   vorkommt oder als Lektüre bleibt. Sie ist nicht Teil des Kursfadens.
+- Optional für Klassen, die schneller sind: die Hintergrundseite
+  [Sortieren mit eigenem Schlüssel](../docs/hintergrund/sortieren-mit-schluessel.md)
+  mit [Übungen](../docs/hintergrund/sortieren-mit-schluessel-uebungen.md)
+  (Kartenspiel Teilaufgabe 1 und 2, vier Trockenübungen). Selbst lösen, bevor
+  du sie einsetzt. Zwei Stolpersteine: Das Beispiel in Teilaufgabe 1 hat mehrere
+  richtige Ausgaben, `pruefe.vergleiche` meldet dann einen Unterschied. Und die
+  Eingabe von Teilaufgabe 2 hat bis zu 10⁷ Zahlen: Mit der Wortliste aus
+  `vorlage-stufe3.py` brauchen SuS mehrere hundert MB, zeilenweises Lesen ist
+  anspruchslos.
 
 ---
 

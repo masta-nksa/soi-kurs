@@ -88,6 +88,7 @@ Kein Konzept zum Lösen von Aufgaben, aber gut zu wissen.
 |---|---|
 | [M0 — Werkzeugkasten](m00-werkzeugkasten/index.md) | VS Code, Play-Knopf, Ein- und Ausgabedatei, die 5-Minuten-Regel |
 | [Sortierverfahren](hintergrund/sortierverfahren.md) | wie Bubble, Insertion, Merge, Quick und Timsort innen funktionieren |
+| [Sortieren mit eigenem Schlüssel](hintergrund/sortieren-mit-schluessel.md) | mehrere Kriterien, absteigend und aufsteigend gemischt, und wie du eine Reihenfolge begründest, statt sie nur zu vermuten. Dazu [Übungen](hintergrund/sortieren-mit-schluessel-uebungen.md) mit „Kartenspiel" ST1/ST2 |
 
 ---
 

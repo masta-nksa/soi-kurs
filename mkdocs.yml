@@ -75,6 +75,9 @@ nav:
       - Übungen zu M5: m05-sortieren-und-suchen/uebungen.md
   - Hintergrund:
       - Sortierverfahren: hintergrund/sortierverfahren.md
+      - Sortieren mit eigenem Schlüssel:
+          - hintergrund/sortieren-mit-schluessel.md
+          - Übungen zu Schlüssel und Reihenfolge: hintergrund/sortieren-mit-schluessel-uebungen.md
   # Weitere Module werden hier ergaenzt, sobald sie gebaut sind: M6
   # Zeichenketten und Gitter, M7 Konstruktive Verfahren, B1 und B2 fuer
   # Strang B.

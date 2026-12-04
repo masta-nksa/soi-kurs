@@ -129,12 +129,21 @@ Modellierungsaufgabe, sonst wenig.
 | **Rubiks Knauf** | ST1 „Anzahl Aufzieh-Schritte" (17 P) | Rechenvorschrift, Modulo | M1 | **C** |
 | **Felsbrocken** | ST1 (10 P), Schranken nicht ausgewiesen | Muster auf Gitter legen | M6 | **C** |
 | **Palatinusgruft** | ST1: N·M ≤ 1000 | Gitter, Ausgabe begrenzt | M6, **M7** | **C** |
-| **Kartenspiel** | ST1: N ≤ 1000 → mit T = 100 zu langsam | Karten gegeneinander ausspielen | M5 | **C** |
+| **Kartenspiel** | ST1: N ≤ 1000 · ST2: N ≤ 5·10⁵ | Karten gegeneinander ausspielen | M5, Hintergrund *Sortieren mit eigenem Schlüssel* | **B** *(im Einsatz: ST1/ST2)* |
 | **Dada** | — | N−1 Durchgänge, zusammenhängend = Baum | **M7** | **D** |
 | **Bäume** | — | Kreativitätsturnier | — | **D** |
 
 `Gleitschirmfliegen` ST1 mit N = 2 ist ein guter erster Erfolg, und ST2 mit
 fallenden Höhen ist eine echte Verschärfung, die trotzdem im Rahmen bleibt.
+
+**Korrektur zu `Kartenspiel`.** Die frühere Einstufung „C, zu langsam" galt nur
+für den Weg ohne Sortieren. Mit Sortieren ist ST1 bei N ≤ 1000 völlig
+unkritisch, und ST2 (N ≤ 5·10⁵, höchstens 10 grosse Testfälle) geht in einem
+Durchgang. Beide Teilaufgaben sind jetzt Übungen zur Hintergrundseite *Sortieren
+mit eigenem Schlüssel*. Zwei Stolpersteine: Das Beispiel in ST1 hat mehrere
+richtige Ausgaben, `pruefe.vergleiche` meldet dann einen Unterschied. Und die
+Eingabe von ST2 hat bis zu 10⁷ Zahlen, die Wortliste aus Gerüststufe 3 braucht
+dafür mehrere hundert MB. ST3 bis ST5 (Punkte pro Karte) sind nicht eingebaut.
 
 ---
 
@@ -221,7 +230,7 @@ also völlig unkritisch.
 | M2 Vollständige Suche | `Gipfel` ST1/2 (2022), `Stickers` ST1/2 (2020) | `Bambus` ST1, `Arc Match` ST1, `Trampolin` ST2 |
 | M3 Laufzeitdenken | `Gipfel` ST2 → ST3 (N = 5 → 10⁶) | `Treppenlauf` ST3/4, `Seilbahnen` |
 | M4 Felder & lineare Technik | `Kalender` ST1 (2024) | `Landschaftsgestaltung` |
-| M5 Sortieren & Suchen | `Thermalquellen` ST1 (2023) | `Ausstellung` ST1, `Kartenspiel` |
+| M5 Sortieren & Suchen | `Thermalquellen` ST1 (2023) | `Ausstellung` ST1; `Kartenspiel` ST1/ST2 ist bereits Übung der Hintergrundseite |
 | M6 Konstruktive Verfahren | `Mahjong` ST1 (2018), `Mäusetanz` ST1/2 (2022) | `Greifer-Sortierung` ST2, `Pyramiden` ST2 |
 | M7 Pseudocode & Simulation | `Greifer-Sortierung` ST1 (2022), `Trampolin` ST1 | die sechs Theorie-Teilaufgaben aus Befund 4 |
 

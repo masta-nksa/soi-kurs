@@ -103,6 +103,11 @@ Der letzte Eintrag `i` ist ein Handgriff, den du oft brauchst: Er nimmt die
 **ursprüngliche Nummer** mit ins Tupel. Ohne ihn weisst du nach dem Sortieren
 nicht mehr, welches Element woher kam.
 
+Wie du mit `key=` nach eigenen Regeln sortierst, auch absteigend und aufsteigend
+gemischt, und wie du eine vermutete Reihenfolge begründest, steht auf
+[Sortieren mit eigenem Schlüssel](../hintergrund/sortieren-mit-schluessel.md).
+Optional, aber hilfreich, sobald mehrere Eigenschaften zählen.
+
 ### Laufzeit
 
 `sort()` braucht O(N log N) Schritte. Das `log N` ist der Grund, warum Sortieren

@@ -124,3 +124,4 @@ funktioniert. Du brauchst sie nicht, um Aufgaben zu lösen.
 | Seite | passt zu |
 |---|---|
 | [Sortierverfahren](hintergrund/sortierverfahren.md) | M5, und M3 als Vergleich von Komplexitäten |
+| [Sortieren mit eigenem Schlüssel](hintergrund/sortieren-mit-schluessel.md) | M5, nach dem Konzeptblock „Sortieren als Vorverarbeitung"; mit [Übungen](hintergrund/sortieren-mit-schluessel-uebungen.md) zu `cardgame` ST1/ST2 |
